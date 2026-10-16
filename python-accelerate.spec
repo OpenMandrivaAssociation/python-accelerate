@@ -1,6 +1,6 @@
 Name:		python-accelerate
-Version:	1.14.0
-Release:	2
+Version:	1.15.0
+Release:	1
 Summary:	Simple way to train and use PyTorch models with multi-GPU
 License:	Apache-2.0
 Group:		Development/Python
